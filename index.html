@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+  <title>新手父母备孕育儿知识库</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">🌱 孕育知识闯关</div>
+    <div class="brand-sub">新手父母 · 备孕 / 孕期 / 分娩 / 育儿 答题库</div>
+  </header>
+
+  <main id="app"><!-- 引擎渲染 --></main>
+
+  <div id="modal" class="modal hidden"><div class="modal-card" id="modal-card"></div></div>
+
+  <footer class="app-footer">
+    ⚠️ 本游戏仅供学习参考，不能替代专业医疗诊断与就医。知识点锚定权威指南。
+  </footer>
+
+  <script src="data/stages.js"></script>
+  <script src="data/illustrations.js"></script>
+  <script src="data/prep.js"></script>
+  <script src="data/pregnancy.js"></script>
+  <script src="data/delivery.js"></script>
+  <script src="data/parenting.js"></script>
+  <script src="data/extra.js"></script>
+  <script src="data/extra2.js"></script>
+  <!-- 模块化引擎：按依赖顺序加载 -->
+  <script src="js/utils.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/session.js"></script>
+  <script src="js/pages.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
